@@ -1,0 +1,199 @@
+# Sports Club Website - Sample Data Insertion Script
+
+use sports-club
+
+# Insert Events
+db.events.deleteMany({})  # Clear existing events
+
+db.events.insertMany([
+  {
+    "title": "Football Training - Beginners",
+    "description": "Basic football skills training session for beginners. Learn ball control, basic passes, and shooting techniques.",
+    "date": ISODate("2024-04-15T10:00:00Z"),
+    "time": "10:00 AM",
+    "location": "Main Stadium - Field A",
+    "type": "Training",
+    "capacity": 30,
+    "registrations": 15,
+    "createdAt": ISODate()
+  },
+  {
+    "title": "Cricket Match - Friendly",
+    "description": "Friendly cricket match between two club teams. All-rounder performance showcase.",
+    "date": ISODate("2024-04-20T14:00:00Z"),
+    "time": "2:00 PM",
+    "location": "Cricket Ground - Main Pitch",
+    "type": "Match",
+    "capacity": 50,
+    "registrations": 45,
+    "createdAt": ISODate()
+  },
+  {
+    "title": "Basketball Tournament",
+    "description": "Inter-club basketball tournament with 8 teams competing. Win prizes and showcase your skills!",
+    "date": ISODate("2024-05-01T15:30:00Z"),
+    "time": "3:30 PM",
+    "location": "Indoor Court - Gym Hall B",
+    "type": "Tournament",
+    "capacity": 100,
+    "registrations": 87,
+    "createdAt": ISODate()
+  },
+  {
+    "title": "Tennis Practice",
+    "description": "Regular tennis practice and coaching for intermediate players.",
+    "date": ISODate("2024-04-18T08:00:00Z"),
+    "time": "8:00 AM",
+    "location": "Tennis Courts - Court 1-5",
+    "type": "Training",
+    "capacity": 20,
+    "registrations": 12,
+    "createdAt": ISODate()
+  },
+  {
+    "title": "Social Sports Evening",
+    "description": "Casual sports evening with multiple activities including badminton, table tennis, and volleyball.",
+    "date": ISODate("2024-04-22T18:00:00Z"),
+    "time": "6:00 PM",
+    "location": "Community Hall",
+    "type": "Social",
+    "capacity": 50,
+    "registrations": 28,
+    "createdAt": ISODate()
+  }
+])
+
+# Insert Members
+db.members.deleteMany({})  # Clear existing members
+
+db.members.insertMany([
+  {
+    "name": "John Doe",
+    "email": "john.doe@email.com",
+    "phone": "555-0001",
+    "sports": ["Football", "Cricket"],
+    "joinDate": ISODate("2023-01-15"),
+    "membershipStatus": "Active",
+    "address": "123 Main Street",
+    "city": "New York",
+    "state": "NY",
+    "zipCode": "10001",
+    "emergencyContact": "Jane Doe",
+    "emergencyPhone": "555-0002",
+    "createdAt": ISODate()
+  },
+  {
+    "name": "Sarah Smith",
+    "email": "sarah.smith@email.com",
+    "phone": "555-0003",
+    "sports": ["Basketball", "Volleyball"],
+    "joinDate": ISODate("2023-03-20"),
+    "membershipStatus": "Active",
+    "address": "456 Oak Avenue",
+    "city": "Los Angeles",
+    "state": "CA",
+    "zipCode": "90001",
+    "emergencyContact": "Mike Smith",
+    "emergencyPhone": "555-0004",
+    "createdAt": ISODate()
+  },
+  {
+    "name": "Michael Johnson",
+    "email": "michael.j@email.com",
+    "phone": "555-0005",
+    "sports": ["Tennis", "Badminton"],
+    "joinDate": ISODate("2023-06-10"),
+    "membershipStatus": "Active",
+    "address": "789 Pine Road",
+    "city": "Chicago",
+    "state": "IL",
+    "zipCode": "60601",
+    "emergencyContact": "Lisa Johnson",
+    "emergencyPhone": "555-0006",
+    "createdAt": ISODate()
+  },
+  {
+    "name": "Emily Chen",
+    "email": "emily.chen@email.com",
+    "phone": "555-0007",
+    "sports": ["Cricket", "Tennis"],
+    "joinDate": ISODate("2023-07-05"),
+    "membershipStatus": "Active",
+    "address": "321 Elm Street",
+    "city": "San Francisco",
+    "state": "CA",
+    "zipCode": "94102",
+    "emergencyContact": "David Chen",
+    "emergencyPhone": "555-0008",
+    "createdAt": ISODate()
+  },
+  {
+    "name": "David Martinez",
+    "email": "david.m@email.com",
+    "phone": "555-0009",
+    "sports": ["Football", "Basketball"],
+    "joinDate": ISODate("2023-09-12"),
+    "membershipStatus": "Active",
+    "address": "654 Maple Drive",
+    "city": "Houston",
+    "state": "TX",
+    "zipCode": "77001",
+    "emergencyContact": "Carlos Martinez",
+    "emergencyPhone": "555-0010",
+    "createdAt": ISODate()
+  },
+  {
+    "name": "Jessica Brown",
+    "email": "jessica.b@email.com",
+    "phone": "555-0011",
+    "sports": ["Volleyball", "Badminton", "Tennis"],
+    "joinDate": ISODate("2024-01-08"),
+    "membershipStatus": "Active",
+    "address": "987 Birch Lane",
+    "city": "Miami",
+    "state": "FL",
+    "zipCode": "33101",
+    "emergencyContact": "Robert Brown",
+    "emergencyPhone": "555-0012",
+    "createdAt": ISODate()
+  }
+])
+
+# Insert Contact Messages
+db.contacts.deleteMany({})  # Clear existing contacts
+
+db.contacts.insertMany([
+  {
+    "name": "Alex Wilson",
+    "email": "alex.wilson@email.com",
+    "phone": "555-1001",
+    "subject": "Membership Inquiry",
+    "message": "I am interested in joining the sports club. Can you provide more information about membership fees and available sports?",
+    "status": "New",
+    "createdAt": ISODate()
+  },
+  {
+    "name": "Rachel Green",
+    "email": "rachel.green@email.com",
+    "phone": "555-1002",
+    "subject": "Event Registration Issue",
+    "message": "I tried to register for the football tournament but encountered an error. Please help me register.",
+    "status": "New",
+    "createdAt": ISODate()
+  },
+  {
+    "name": "Tom Anderson",
+    "email": "tom.anderson@email.com",
+    "phone": "555-1003",
+    "subject": "Coaching Inquiry",
+    "message": "Does the club offer one-on-one coaching sessions? I would like to improve my cricket skills.",
+    "status": "New",
+    "createdAt": ISODate()
+  }
+])
+
+# Display summary
+echo "Data insertion complete!"
+db.events.countDocuments()
+db.members.countDocuments()
+db.contacts.countDocuments()
